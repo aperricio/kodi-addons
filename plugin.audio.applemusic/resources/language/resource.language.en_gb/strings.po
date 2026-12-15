@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30000"
+msgid "Account"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Media-User-Token (cookie media-user-token of music.apple.com)"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Storefront (es, us, mx...)"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Language (es-ES, en-US...)"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Developer token (optional, only if automatic detection fails)"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Forced view ID for albums/artists (Estuary: 500 wall, 52 icon wall, 51 poster; empty = automatic)"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Import session from browser (Firefox, Chrome, Chromium, Brave, Vivaldi)"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Use Kodi's music player (turn off for compatibility mode, which needs a player rule)"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Experimental: tell Apple what you played (history / Replay)"
+msgstr ""
