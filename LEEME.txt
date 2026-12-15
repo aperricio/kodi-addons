@@ -1,14 +1,15 @@
-INSTRUCCIONES
+REPOSITORIO KODI - APERRICIO
 
-Repositorio GitHub: aperricio/kodi-addons
-ID interno del repositorio Kodi: repository.aperricio
-URL de GitHub Pages: https://aperricio.github.io/kodi-addons/
+Sube TODO el contenido de esta carpeta a la raiz del repositorio GitHub aperricio/kodi-addons.
+No subas esta carpeta contenedora ni el ZIP exterior.
 
-1. Descomprime este paquete.
-2. Sube TODO el contenido de la carpeta kodi_repository_aperricio directamente a la raiz del repositorio GitHub aperricio/kodi-addons.
-3. En GitHub, Settings > Pages: Deploy from a branch, rama main, carpeta /(root).
-4. Espera a que Pages publique el sitio.
-5. El ZIP que instalaras inicialmente en Kodi es repository.aperricio/repository.aperricio-1.0.0.zip.
+Estructura esperada en GitHub Pages:
+/addons.xml
+/addons.xml.md5
+/repository.aperricio/repository.aperricio-1.0.0.zip
+/plugin.audio.applemusic/plugin.audio.applemusic-1.2.0.zip
 
-El addon original plugin.audio.applemusic-1.2.0.zip se incluye sin modificar.
-Para publicar versiones nuevas, sube el nuevo ZIP, actualiza la version en el addon.xml del addon, regenera addons.xml y addons.xml.md5, y publica los cambios. La version debe aumentar para que Kodi detecte la actualizacion.
+GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root).
+URL base: https://aperricio.github.io/kodi-addons/
+
+El ZIP de Apple Music se conserva byte por byte desde el archivo original proporcionado.

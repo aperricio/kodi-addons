@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="repository.aperricio" name="aperricio Add-on Repository" version="1.0.0" provider-name="aperricio">
-  <requires>
-    <import addon="xbmc.addon" version="12.0.0"/>
-  </requires>
+  <requires><import addon="xbmc.addon" version="12.0.0"/></requires>
   <extension point="xbmc.addon.repository" name="aperricio Add-on Repository">
     <dir>
       <info compressed="false">https://aperricio.github.io/kodi-addons/addons.xml</info>
@@ -13,7 +11,6 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="es_ES">Repositorio personal de complementos para Kodi</summary>
     <description lang="es_ES">Repositorio personal de aperricio para distribuir y actualizar complementos de Kodi.</description>
-    <platform>all</platform>
-    <license>MIT</license>
+    <platform>all</platform><license>MIT</license>
   </extension>
 </addon>
