@@ -47,7 +47,6 @@
   </extension>
 </addon>
   
-<addons>
 <addon id="plugin.audio.applemusic" name="Apple Music" version="1.3.0" provider-name="aperricio">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
