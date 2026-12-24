@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
+<addon id="plugin.video.ytlibrary" name="YT Video" version="1.0.3" provider-name="aperricio">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="inputstream.adaptive" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="startup"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="es_ES">YouTube en Kodi con tu cuenta y la calidad que elijas</summary>
+    <summary lang="en_GB">YouTube in Kodi with your account and the quality you choose</summary>
+    <description lang="es_ES">Tus suscripciones, canales, listas de reproducción, ver más tarde, me gusta, historial y recomendados, además de búsqueda en YouTube. Reproduce con yt-dlp, deja elegir la resolución (hasta 4K) y prepara el siguiente vídeo de las listas para acortar las esperas. La sesión de Google es opcional: sin ella se puede buscar y reproducir. Requiere Kodi 20 o superior, yt-dlp, deno e inputstream.adaptive.</description>
+    <description lang="en_GB">Your subscriptions, channels, playlists, watch later, liked videos, history and recommendations, plus YouTube search. Plays with yt-dlp, lets you choose the resolution (up to 4K) and prepares the next video in playlists to shorten waits. Signing in is optional: you can search and play without an account. Requires Kodi 20+, yt-dlp, deno and inputstream.adaptive.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+    <license>MIT</license>
+  </extension>
+</addon>
+  
 <addon id="plugin.audio.applemusicunoficial" name="Apple Music" version="1.3.2" provider-name="aperricio">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
