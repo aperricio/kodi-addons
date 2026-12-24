@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
+<addon id="plugin.audio.ytmlibrary" name="YT Music" version="1.4.0" provider-name="local">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests"/>
+    <import addon="script.module.yt-dlp" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py"> 
+    <provides>audio</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="startup"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="es_ES">Tu biblioteca de YouTube Music en Kodi, con las versiones de estudio</summary>
+    <summary lang="en_GB">Your YouTube Music library in Kodi, playing the studio versions</summary>
+    <description lang="es_ES">Tu biblioteca de YouTube Music (artistas, álbumes y listas de reproducción) y búsqueda en todo el catálogo, con ytmusicapi. Reproduce siempre la versión de estudio con yt-dlp y precarga las siguientes pistas para que no haya esperas. La sesión de Google es opcional: sin ella se puede buscar y reproducir. Requiere Kodi 20 o superior (Python 3.10+) y yt-dlp.</description>
+    <description lang="en_GB">Your YouTube Music library (artists, albums and playlists) plus catalogue search, via ytmusicapi. Always plays the studio version with yt-dlp and prefetches upcoming tracks to avoid gaps. Signing in is optional: you can search and play without an account. Requires Kodi 20+ (Python 3.10+) and yt-dlp.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+    <license>MIT</license>
+  </extension>
+</addon>
+  
 <addon id="plugin.video.ytlibrary" name="YT Video" version="1.0.5" provider-name="aperricio">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
